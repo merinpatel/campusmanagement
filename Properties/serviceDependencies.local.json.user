@@ -1,0 +1,38 @@
+{
+  "dependencies": {
+    "compute.appService1": {
+      "restored": true,
+      "restoreTime": "2026-12-11T16:31:50.622121Z"
+    },
+    "mssql1": {
+      "restored": true,
+      "restoreTime": "2026-12-11T16:34:36.2322466Z"
+    },
+    "secrets1": {
+      "restored": true,
+      "restoreTime": "2026-12-11T16:33:30.7101317Z"
+    }
+  },
+  "parameters": {
+    "mssql1.subscriptionId": {
+      "Name": "mssql1.subscriptionId",
+      "Type": "subscription",
+      "Value": "73893da9-b4fa-4127-8696-870845ec1a23"
+    },
+    "compute.appService1.subscriptionId": {
+      "Name": "compute.appService1.subscriptionId",
+      "Type": "subscription",
+      "Value": "73893da9-b4fa-4127-8696-870845ec1a23"
+    },
+    "mssql1.resourceGroupName": {
+      "Name": "mssql1.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Busmanagementui"
+    },
+    "compute.appService1.resourceGroupName": {
+      "Name": "compute.appService1.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Busmanagementui"
+    }
+  }
+}
